@@ -20,11 +20,6 @@ builder.add_edge("increment", END)
 
 memory = MemorySaver()
 graph = builder.compile(checkpointer=memory)
-config_a = {"configurable": {"thread_id": "test1_thread"}}
-result=graph.invoke({"count": 0, "messages": []}, config_a)
-print(f"result : {result}")
-
-
-config_a = {"configurable": {"thread_id": "test2_thread"}}
+config_a = {"configurable": {"thread_id": "A"}}
 result=graph.invoke({"count": 0, "messages": []}, config_a)
 print(f"result : {result}")
